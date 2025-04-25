@@ -1,0 +1,275 @@
+60:
+  0.5:
+    A* iterations: 522282.9
+    Algorithm Runtime per timestep: 10.208961393827813
+    Cost: 189820.7
+    Makespan: 2017
+    Max A* iterations:
+    - 1223
+    - 1685
+    - 2901
+    - 2009
+    - 2657
+    - 2699
+    - 2935
+    - 2380
+    - 2055
+    - 2212
+    Service Time: 51.39997456777327
+    Throughput: 0.49628360131768984
+  3:
+    A* iterations: 446677.8
+    Algorithm Runtime per timestep: 22.887087466922253
+    Cost: 47377.9
+    Makespan: 760.9
+    Max A* iterations:
+    - 1198
+    - 1660
+    - 995
+    - 869
+    - 1513
+    - 2067
+    - 1626
+    - 1493
+    - 1576
+    - 1286
+    Service Time: 197.65756426456034
+    Throughput: 1.3145392727972491
+  10:
+    A* iterations: 181540.9
+    Algorithm Runtime per timestep: 14.302477937837443
+    Cost: 45724.6
+    Makespan: 742.5
+    Max A* iterations:
+    - 1365
+    - 1360
+    - 2162
+    - 1356
+    - 1870
+    - 11898
+    - 1725
+    - 2022
+    - 1056
+    - 901
+    Service Time: 319.76001190816
+    Throughput: 1.3472214374690534
+120:
+  0.5:
+    A* iterations: 690321.1
+    Algorithm Runtime per timestep: 13.283886358739862
+    Cost: 445138.7
+    Makespan: 2062.9
+    Max A* iterations:
+    - 2158
+    - 1729
+    - 3052
+    - 2209
+    - 1375
+    - 5216
+    - 3453
+    - 2968
+    - 1847
+    - 2016
+    Service Time: 49.30228264749223
+    Throughput: 0.48526173068031986
+  3:
+    A* iterations: 355525.2
+    Algorithm Runtime per timestep: 37.183247893085344
+    Cost: 57979.5
+    Makespan: 452.1
+    Max A* iterations:
+    - 1741
+    - 3571
+    - 10474
+    - 2466
+    - 2803
+    - 4646
+    - 2139
+    - 2818
+    - 1888
+    - 2058
+    Service Time: 81.70255474617552
+    Throughput: 2.2122117024246526
+  10:
+    A* iterations: 468587.6
+    Algorithm Runtime per timestep: 50.84375628746937
+    Cost: 49868.1
+    Makespan: 400
+    Max A* iterations:
+    - 3390
+    - 3712
+    - 2058
+    - 2262
+    - 1886
+    - 2684
+    - 1623
+    - 3254
+    - 3488
+    - 1846
+    Service Time: 154.23581855632816
+    Throughput: 2.5002340021989164
+240:
+  0.5:
+    A* iterations: 805984.5
+    Algorithm Runtime per timestep: 17.24210051576198
+    Cost: 937735.7
+    Makespan: 2056.2
+    Max A* iterations:
+    - 2569
+    - 2748
+    - 1453
+    - 2621
+    - 2440
+    - 2947
+    - 2193
+    - 2002
+    - 2206
+    - 2336
+    Service Time: 49.093655546050755
+    Throughput: 0.48679209881705887
+  3:
+    A* iterations: 1035756.1
+    Algorithm Runtime per timestep: 114.30464365978197
+    Cost: 126342.8
+    Makespan: 388.1
+    Max A* iterations:
+    - 3522
+    - 4149
+    - 2105
+    - 2859
+    - 5846
+    - 2886
+    - 2448
+    - 6333
+    - 2220
+    - 6351
+    Service Time: 54.06004875609399
+    Throughput: 2.5784145496138047
+  10:
+    A* iterations: 1694798.3
+    Algorithm Runtime per timestep: 243.6471415938863
+    Cost: 64007.4
+    Makespan: 247.3
+    Max A* iterations:
+    - 7634
+    - 4117
+    - 4829
+    - 5128
+    - 3408
+    - 14731
+    - 10545
+    - 6291
+    - 5936
+    - 7206
+    Service Time: 84.42693086313558
+    Throughput: 4.044256559834348
+360:
+  0.5:
+    A* iterations: 5940046.6
+    Algorithm Runtime per timestep: 87.4121158163404
+    Cost: 1398496
+    Makespan: 2010.5
+    Max A* iterations:
+    - 2747
+    - 4057
+    - 2699
+    - 2734
+    - 2556
+    - 2371
+    - 2426
+    - 2193
+    - 6669
+    - 3084
+    Service Time: 48.57968319106044
+    Throughput: 0.4976746266446077
+  3:
+    A* iterations: 1324845
+    Algorithm Runtime per timestep: 147.27598170520156
+    Cost: 221660
+    Makespan: 388.2
+    Max A* iterations:
+    - 3427
+    - 4494
+    - 2948
+    - 3097
+    - 5109
+    - 2921
+    - 6788
+    - 6054
+    - 6348
+    - 3386
+    Service Time: 52.65899764386777
+    Throughput: 2.578561111003336
+  10:
+    A* iterations: 2069593.2
+    Algorithm Runtime per timestep: 424.5976691890363
+    Cost: 82529.1
+    Makespan: 205.5
+    Max A* iterations:
+    - 6793
+    - 13163
+    - 8008
+    - 7895
+    - 9783
+    - 9100
+    - 7625
+    - 9437
+    - 10597
+    - 10433
+    Service Time: 70.5766508917333
+    Throughput: 4.867816360682217
+480:
+  0.5:
+    A* iterations: 948950.9
+    Algorithm Runtime per timestep: 24.058487269486648
+    Cost: 1924804.1
+    Makespan: 2055.3
+    Max A* iterations:
+    - 3092
+    - 1519
+    - 2470
+    - 2745
+    - 2595
+    - 3637
+    - 3026
+    - 3040
+    - 2592
+    - 4615
+    Service Time: 48.61379807816934
+    Throughput: 0.48693306650033513
+  3:
+    A* iterations: 1353281.9
+    Algorithm Runtime per timestep: 161.14861482254102
+    Cost: 314778.1
+    Makespan: 387.5
+    Max A* iterations:
+    - 6669
+    - 3442
+    - 4956
+    - 4730
+    - 4023
+    - 4359
+    - 3883
+    - 6287
+    - 4936
+    - 4944
+    Service Time: 52.124630476661785
+    Throughput: 2.5825458920509834
+  10:
+    A* iterations: 3667049.5
+    Algorithm Runtime per timestep: 789.4350060788296
+    Cost: 106356.3
+    Makespan: 190.4
+    Max A* iterations:
+    - 10356
+    - 12475
+    - 14396
+    - 10842
+    - 19964
+    - 16833
+    - 9735
+    - 16340
+    - 8965
+    - 9342
+    Service Time: 66.01153556689663
+    Throughput: 5.25282650008081
