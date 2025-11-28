@@ -55,7 +55,7 @@ class Simulation(object):
         agents_to_move = self.agents
         random.shuffle(agents_to_move)
 
-
+        delayed_agents = set()
         for agent in agents_to_move:
             current_agent_pos = self.actual_paths[agent['name']][-1]
             self.agents_pos_now[agent['name']] = tuple([current_agent_pos['x'], current_agent_pos['y']])
@@ -71,12 +71,13 @@ class Simulation(object):
                     self.actual_paths[agent['name']].append(
                         {'t': self.time, 'x': current_agent_pos['x'], 'y': current_agent_pos['y']})
                     self.agent_pos_next[agent['name']] = tuple([current_agent_pos['x'], current_agent_pos['y']])
+                    delayed_agents.add(agent['name'])
                 else:
                     next_agent_pos = algorithm.get_token()['agents'][agent['name']][1]
                     self.agent_pos_next[agent['name']] = tuple([next_agent_pos[0], next_agent_pos[1]])
 
         collision = True
-        delayed_agents = set()
+        
         while collision:
             collision = False
             collision_set = set()
@@ -115,7 +116,7 @@ class Simulation(object):
 
     def get_new_tasks(self):
         new = []
-        for t in self.tasks:
+        for t in self.tasks: # 2025-07-15 bho: check to process new tasks to the environment based on the time
             if t['start_time'] == self.time:
                 new.append(t)
         return new

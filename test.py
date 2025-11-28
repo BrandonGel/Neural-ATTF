@@ -48,7 +48,7 @@ if __name__ == '__main__':
         encoder.to(device)
         print('Encoder loaded')
 
-    with open(os.path.join(RoothPath.get_root(), 'config.json'), 'r') as json_file:
+    with open(os.path.join(RoothPath.get_root(), 'config2.json'), 'r') as json_file:
         config = json.load(json_file)
     
     args.param = os.path.join(RoothPath.get_root(), os.path.join(config['input_path'], config['input_name']))
@@ -81,15 +81,16 @@ if __name__ == '__main__':
     dimensions = param['map']['dimensions']
     obstacles = param['map']['obstacles']
     non_task_endpoints = param['map']['non_task_endpoints']
+    n_agents = len(param['agents'])
     agents = param['agents']
-    while len(costs) != 25:
+    while len(costs) != 1:  # 2025-07-15: length of cost represent the number of trials
         
         # Generate random tasks and delays
         tasks = gen_tasks_and_delays(param['map']['start_locations'], param['map']['goal_locations'], n_goals, freq)
         
         # Logging the tasks and delays to a file, uncomment to see the tasks and the run number
-        # with open(os.path.join(RoothPath.get_root(), 'tasks_test.yaml'), 'w') as f:
-        #     yaml.safe_dump({'agents': n_agents, 'freq': freq, 'run': run_num, 'valid': len(costs), 'tasks':tasks[:10]}, f)
+        with open(os.path.join(RoothPath.get_root(), 'tasks_test.yaml'), 'w') as f:
+            yaml.safe_dump({'agents': n_agents, 'freq': freq, 'run': run_num, 'valid': len(costs), 'tasks':tasks[:10]}, f)
         
         run_num += 1
         
@@ -102,10 +103,10 @@ if __name__ == '__main__':
                                 a_star_max_iter=max_iter, encoder=encoder)
 
         flag = False
-        cutoff = 4000
+        cutoff = 10000
         while tp.get_completed_tasks() < n_goals:
             simulation.time_forward(tp)
-            print(simulation.get_algo_time())
+            print("Time: ", simulation.get_algo_time())
             if simulation.get_time() > cutoff:
                 flag = True
                 break
@@ -141,17 +142,16 @@ if __name__ == '__main__':
             # Uncomment the following lines to see a visualization of the simulation:
             # !!! Caution: This will take a long time to run for large number of agents or large map !!!
 
-            # import subprocess
-            # import sys
-            # output = {'schedule': simulation.actual_paths, 'cost': cost,
-            #         'completed_tasks_times': tp.get_completed_tasks_times(),
-            #         'n_replans': tp.get_n_replans()}
-            # with open(args.output, 'w') as output_yaml:
-            #     yaml.safe_dump(output, output_yaml)
+            import subprocess
+            import sys
+            output = {'schedule': simulation.actual_paths, 'cost': cost,
+                    'complet ed_tasks_times': tp.get_completed_tasks_times(),
+                    'n_replans': tp.get_n_replans()}
+            with open(args.output, 'w') as output_yaml:
+                yaml.safe_dump(output, output_yaml)
 
-            # create = [sys.executable, '-m', 'Utils.Visualization.visualize', '-slow_factor', '3']
-            # subprocess.call(create)
-
+            create = [sys.executable, '-m', 'Utils.Visualization.visualize', '-slow_factor', '3']
+            subprocess.call(create)
 
     result = {'Cost': mean(costs), 'Makespan': mean(make_spans), 'Service Time': mean(service_times),
               'Algorithm Runtime per timestep': mean(algo_times) * 1000, 'A* iterations': mean(iters), 

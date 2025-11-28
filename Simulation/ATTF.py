@@ -259,9 +259,12 @@ class NeuralATTF(object):
         # Update completed tasks
         for agent_name in self.token['agents']:
             pos = self.simulation.actual_paths[agent_name][-1]
+            # 2025-07-15 bho : Check if agent has a task assignment && if agent is at the task goal location & the number of task assigned to agent is 1
             if agent_name in self.token['agents_to_tasks'] and \
                 (pos['x'], pos['y']) == tuple(self.token['agents_to_tasks'][agent_name]['goal']) and \
-                    len(self.token['agents'][agent_name]) == 1:
+                    len(self.token['agents'][agent_name]) == 1: 
+                
+                # 2025-07-15 bho : Check if agent is not set to safety idling -> pop task and record time
                 if self.token['agents_to_tasks'][agent_name]['task_name'] != 'safe_idle':
                     self.token['completed_tasks'] = self.token['completed_tasks'] + 1
                     self.token['completed_tasks_times'][self.token['agents_to_tasks'][agent_name]['task_name']] = self.simulation.get_time()

@@ -1,0 +1,29 @@
+agents: 10
+freq: 50
+run: 1
+tasks:
+- goal:
+  - 10
+  - 29
+  start:
+  - 2
+  - 30
+  start_time: 1
+  task_name: task0
+- goal:
+  - 9
+  - 26
+  start:
+  - 13
+  - 15
+  start_time: 1
+  task_name: task1
+- goal:
+  - 17
+  - 23
+  start:
+  - 2
+  - 4
+  start_time: 1
+  task_name: task2
+valid: 0
